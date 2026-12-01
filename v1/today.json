@@ -1,11 +1,11 @@
 {
   "version": 1,
-  "lastUpdated": "2026-11-30T11:13:57.681Z",
-  "date": "2026-11-30",
-  "isSchoolDay": false,
+  "lastUpdated": "2026-12-01T11:13:56.070Z",
+  "date": "2026-12-01",
+  "isSchoolDay": true,
   "currentLP": "4",
   "currentYear": "2026 - 2027",
   "currentSemester": "Semester 1 (Fall)",
   "currentProgressReport": null,
-  "dayType": "HOL"
+  "dayType": "Schoolday"
 }
