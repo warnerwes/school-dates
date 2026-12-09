@@ -1,14 +1,7 @@
 {
   "version": 1,
-  "lastUpdated": "2026-12-08T11:13:56.180Z",
-  "lastRunOk": true,
-  "source": "PLSIS report 2618 (Pacific Coast)",
-  "counts": {
-    "schoolYears": 4,
-    "semesters": 7,
-    "progressReports": 5,
-    "learningPeriods": 22,
-    "schoolDays": 583,
-    "holidays": 72
-  }
+  "lastUpdated": "2026-12-09T11:13:56.578Z",
+  "lastRunOk": false,
+  "error": "GitHub PATCH https://api.github.com/repos/warnerwes/school-dates/git/refs/heads/main failed with HTTP 500",
+  "source": "PLSIS report 2618 (Pacific Coast)"
 }
